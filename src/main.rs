@@ -1,3 +1,10 @@
+mod command;
+mod error;
+mod parser;
+
 fn main() {
-    println!("Hello, world!");
+
+    let input = "Exists time";
+    let result = parser::parse_command(input);
+    println!("{:?}", result);
 }
